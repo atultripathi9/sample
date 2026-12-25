@@ -1,2 +1,3 @@
 # sample
-This is my first Repository.
+This is my very first Repository.
+Author - Atul Tripathi
